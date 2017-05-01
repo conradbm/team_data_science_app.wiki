@@ -9,4 +9,4 @@ Welcome to the team_data_science_app wiki!
                             _git commit -m "commit message"_  
                             _git push origin nameofbranch_
 
-**[Official Documentation]()
+**[Official Documentation](https://github.com/conradbm/team_data_science_app/wiki/Why-should-you-use-this-app%3F)**
